@@ -6,7 +6,7 @@
     "yhteenveto": "Hallitus jätti esityksen viemättä eduskuntaan.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "A-Insinöörit nimitti uuden yksikönjohtajan Lappiin",
@@ -15,7 +15,7 @@
     "yhteenveto": "Jarmo Tuomikoski on työskennellyt A-Insinööreillä yli kymmenen vuotta.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Skanskalle korjausurakka Suomen suurimmalta vedenpuhdistuslaitokselta",
@@ -24,7 +24,7 @@
     "yhteenveto": "Työt käynnistyvät keväällä 2027.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Ruoholahden korkein talo menee remonttiin",
@@ -33,7 +33,7 @@
     "yhteenveto": "Valmistelevat työt aloitetaan välittömästi ja hanke valmistuu syyskuussa 2027.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Rovaniemelle nousee uusi hoivakoti",
@@ -42,7 +42,7 @@
     "yhteenveto": "Rakennustyöt ovat alkaneet ja valmista on vuonna 2028.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "17 yrityskauppaa tehtaillut korjausrakentaja kiihdyttää",
@@ -51,7 +51,7 @@
     "yhteenveto": "Korjausrakentaja Remount jatkaa alan yritysten ostamista. Nykyisellä ostotahdilla siitä kasvaa alan suurin pelaaja.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Raju pettymys perheyritykselle – ”Arvelimme, että suunta kääntyisi”",
@@ -60,7 +60,7 @@
     "yhteenveto": "Käännettä on toivottu, mutta rakennusalan iso perheyritys törmää yhä pitkään jäytäneeseen ongelmaan.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Suomalaisilla työmailla ei ole enää varaa palkata suomalaisia – Ay-liikkeen pitää katsoa peiliin",
@@ -69,7 +69,7 @@
     "yhteenveto": "Rakennusliikkeen 40-vuotisen toimitusjohtajauran jälkeen yrityksensä lopettanut Mikko Kurtti ihmettelee, miksi suomalaisilla suurtyömailla työskentelee ulkomaisia työntekijöitä keskellä suurtyöttömyyt...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Ennuste: Asuntorakentaminen elpyy aikaisintaan ensi vuoden lopulla",
@@ -78,7 +78,7 @@
     "yhteenveto": "Asuntojen hinnat nousevat ensi vuonna korkeintaan prosentin, Rakli ennustaa.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Rakentamisesta vihdoin hyviä uutisia: ”Tätä on odotettu pitkään”",
@@ -87,7 +87,25 @@
     "yhteenveto": "Rakennusalan työntekijämäärä kasvoi ensi kertaa liki neljään vuoteen. Kasvua ajavat etenkin datakeskukset ja infrainvestoinnit.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
+  },
+  {
+    "otsikko": "Asuntomarkkinoita vaivaa ”putoavan puukon tauti” – Tämä voisi kääntää hinnat nousuun",
+    "linkki": "https://www.kauppalehti.fi/uutiset/a/4241a658-dc9e-44ee-924e-a30d51862c90?utm_source=rss",
+    "lahde": "Kauppalehti — Suhdanteet",
+    "yhteenveto": "Suomen taloudesta on nyt nähtävissä hyviä merkkejä. Asuntojen hinnat voivat kääntyä maltilliseen nousuun ensi vuonna, jos työllisyys paranee, arvioi Nordean Juho Kostiainen.",
+    "alue": "Koko Suomi",
+    "aihepiiri": "Alan yritykset",
+    "paiva": "2027-01-01"
+  },
+  {
+    "otsikko": "Kuluttajien luottamus edelleen heikkoa",
+    "linkki": "https://www.kauppalehti.fi/uutiset/a/ab7f1683-8a54-4372-baf2-7783f5ed6e4d?utm_source=rss",
+    "lahde": "Kauppalehti — Suhdanteet",
+    "yhteenveto": "Kuluttajien luottamus nousi joulukuussa hieman marraskuun tasolta, mutta pysyi yhä selvästi pakkasella. Samaan aikaan Elinkeinoelämän keskusliiton mittaama yritysten luottamus piristyi etenkin rakenta...",
+    "alue": "Koko Suomi",
+    "aihepiiri": "Alan yritykset",
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Pahaenteinen kysymys kummittelee nyt Fed-pomon päässä",
@@ -96,7 +114,7 @@
     "yhteenveto": "",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "”Suomen talouskasvun suurimmat uhkatekijät” – Inflaatioluvuissa huolestuttava merkki",
@@ -105,7 +123,7 @@
     "yhteenveto": "Kuluttajahintojen nousuvauhti kiihtyi vuositasolla marraskuussa Suomessa, mutta lokakuuhun verrattuna hinnat laskivat. Lähi-idässä käytävä sota uhkaa ekonomistin mukaan siirtyä yhä enemmän hintoihin m...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Synkkä viesti Suomen taloudesta – Riikka Purra väläyttää eläkemenojen vähentämistä",
@@ -114,25 +132,7 @@
     "yhteenveto": "Luottoluokittaja Moody’s laski Suomen luottoluokitusnäkymät negatiivisiksi. Valtiovarainministeri sanoo, että sopeuttaminen jatkuu ensi hallituskaudellakin ja väläyttää kipeitä leikkauksia.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
-  },
-  {
-    "otsikko": "Metsäteollisuudesta hyviä ja huonoja uutisia – Erityisesti yksi tuote vetää nyt ulkomailla",
-    "linkki": "https://www.kauppalehti.fi/uutiset/a/e194f1ce-2d14-4cee-aa46-3fdcfa589c25?utm_source=rss",
-    "lahde": "Kauppalehti — Suhdanteet",
-    "yhteenveto": "Tuotanto kasvoi, mutta metsäteollisuuden suhdannetilanne jatkui heikkona vuoden kolmannella neljänneksellä.",
-    "alue": "Koko Suomi",
-    "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
-  },
-  {
-    "otsikko": "Omistajat pakenivat kahdesti maasta – Tässä firmassa piisaa dramatiikkaa",
-    "linkki": "https://www.kauppalehti.fi/uutiset/a/43facfe5-0de9-4f64-850d-a1baedfdb5dd?utm_source=rss",
-    "lahde": "Kauppalehti — Suhdanteet",
-    "yhteenveto": "Suuri yleisö tuntee heikosti perheyritys Algolin, vaikka sen historia on täynnä dramaattisia käänteitä.",
-    "alue": "Koko Suomi",
-    "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Jättimäinen rahasto räväyttää: Sijoittaa Suomeen yli miljardin",
@@ -141,7 +141,7 @@
     "yhteenveto": "Toimistot ja kauppakeskukset eivät kiinteistösijoittajille oikein maistu. Alan suuri toimija kertoo, mikä sektori vetää ostajia.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Nokian jättämä toimistopommi tikittää",
@@ -150,7 +150,7 @@
     "yhteenveto": "Paljon puhutaan pakosta palata etätöistä toimistolle, eikä mikään ihme. Pääkaupunkiseudulla ei koskaan ole ollut yhtä paljon tyhjää toimistotilaa.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Samppa Lajunen suree sijoittajien menettämiä rahoja, muttei anna epäonnistumisen määrittää itseään ihmisenä",
@@ -159,7 +159,7 @@
     "yhteenveto": "Olympiamitalisti Samppa Lajunen tottui voittamaan urheilussa ja sijoittamisessa, kunnes peräkkäiset kriisit kaatoivat luksushotelli The Hotel Marian. Epäonninen hotellihanke vei Lajuselta miljoonan om...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Krista von Schantz huomasi valtavan virheen sijoitussalkussaan – Sitten hän teki päätöksen, jonka jälkeen tuotot alkoivat virrata",
@@ -168,7 +168,7 @@
     "yhteenveto": "Yhdeksän vuotta sitten Krista von Schantz huomasi virheen salkussaan. Sitten hän päätti tehdä juuri sen, mitä moni suomalainen sijoittaja välttelee. Nyt hän on matkalla kohti miljoonan euron tavoitett...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Yrittäjän painajainen: Valtio tarvitsee tilat, velkaa 60 000 euroa",
@@ -177,133 +177,97 @@
     "yhteenveto": "Intialainen ravintola joutuu lopettamaan, koska Valtioneuvosto tarvitsee tilat väistötiloiksi. Uusista tiloista ei ole tietoa.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Venäjä varoitti Suomen viranomaisia ohjuksesta, ensimmäiset vastaukset Venäjältä saatu",
-    "linkki": "https://yle.fi/a/74-20264009?origin=rss",
+    "otsikko": "Kaksi nuorta poistui pyörillä Forssan huoltoasemapalon luota – poliisi pyytää havaintoja ja epäilee rikosta",
+    "linkki": "https://yle.fi/a/74-20264782?origin=rss",
     "lahde": "Yle Uutiset — Talous",
-    "yhteenveto": "Pyhäjärvellä alas ammuttu H-101-ohjus tuli Venäjältä Laatoka suunnalta ja ylitti rajan Parikkalan lähistöllä.",
+    "yhteenveto": "Poliisin tiedon mukaan paikalta poistui pyörillä kaksi nuorta heti palon sytyttyä.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Ulkoministeriö puhutteli Venäjän suurlähettilään",
-    "linkki": "https://yle.fi/a/74-20264005?origin=rss",
+    "otsikko": "50 vuotta sitten Suomessa tapahtui kuntaliitos, jonka takia autoista katkottiin antennit ja viattomia vedettiin turpaan",
+    "linkki": "https://yle.fi/a/74-20264206?origin=rss",
     "lahde": "Yle Uutiset — Talous",
-    "yhteenveto": "",
+    "yhteenveto": "Kotka, Karhula ja Kymi yhdistettiin yhdeksi kaupungiksi vuonna 1977.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Ylen chatissa keskusteltiin aatonaaton ilmatilaloukkauksesta",
-    "linkki": "https://yle.fi/a/74-20264004?origin=rss",
+    "otsikko": "Juopunut moottorikelkkailija peruutti päin autoa Levillä",
+    "linkki": "https://yle.fi/a/74-20264778?origin=rss",
     "lahde": "Yle Uutiset — Talous",
-    "yhteenveto": "Rajavartiolaitos, Ilmavoimat ja poliisi kertoivat tiedotustilaisuudessa Pyhäjärven tapahtumien jälkeisistä viranomaistoimista.",
+    "yhteenveto": "Illan ja yön aikana Lapin poliisi joutui kirjaamaan lukuisia rattijuopumuksia ja väkivaltarikoksia.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Asiantuntija: Tahallisuutta ei voida sulkea pois – ohjus voisi tuhota kerrostalon",
-    "linkki": "https://yle.fi/a/74-20264000?origin=rss",
+    "otsikko": "Oulussa synnytettyjen lappilaisvauvojen määrä kasvoi – Lapille iso lasku äitien valinnanvapaudesta",
+    "linkki": "https://yle.fi/a/74-20264308?origin=rss",
     "lahde": "Yle Uutiset — Talous",
-    "yhteenveto": "Sota-analyytikko Emil Kastehelmi arvioi jutussa H-101-risteilyohjuksen tuhovoimaa.",
+    "yhteenveto": "Meri-Lapin viiden kunnan äideistä yli puolet suuntasi synnyttämään Ouluun Lapin keskussairaalan sijaan. Lapissa syntyi vauvoja viimevuotista enemmän.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Pyhäjärvellä ammuttiin alas venäläinen risteilyohjus",
-    "linkki": "https://yle.fi/a/74-20263996?origin=rss",
+    "otsikko": "Ukrainalainen toimittaja on varma, että Venäjä hyökkää Suomeen, Baltiaan tai Puolaan",
+    "linkki": "https://yle.fi/a/74-20264505?origin=rss",
     "lahde": "Yle Uutiset — Talous",
-    "yhteenveto": "Kyseessä oli ensimmäinen kerta rauhan aikana, kun Suomi on tuhonnut ohjuksen maaperällään.",
+    "yhteenveto": "Kolme pääkaupunkiseudulla asuvaa ukrainalaista kommentoi joulun ohjustapausta suurin piirtein samoin sanankääntein. Heidän mielestään kyseessä ei ollut vahinko.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Seuraamme | Ohjuksen raivaamisesta vaaratiedote Keski-Suomen ja Pohjois-Pohjanmaan alueelle",
-    "linkki": "https://www.ksml.fi/uutissuomalainen/10072935",
+    "otsikko": "Näistä Keski-Suomen ruokakaupoista voi pian tilata alkoholijuomia kotiinkuljetuksena",
+    "linkki": "https://www.ksml.fi/paikalliset/10077737",
     "lahde": "Keskisuomalainen",
     "yhteenveto": "",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Pekka Toveri ei pidä Pyhäjärven tapahtumia vahinkona",
-    "linkki": "https://www.ksml.fi/uutissuomalainen/10072966",
-    "lahde": "Keskisuomalainen",
-    "yhteenveto": "\"Tuskin mikään vahinko, varsinkin kun 'sattumalta' lensi kohti aluetta, jossa on useampi Puolustusvoimien varikkoa\", Toveri sanoo alas ammutusta venäläisohjuksesta.",
-    "alue": "Koko Suomi",
-    "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
-  },
-  {
-    "otsikko": "Pekka Mervola Huomioita | Suomalaisten joulurauha särkyi",
-    "linkki": "https://www.ksml.fi/paakirjoitus-mielipide/10072863",
+    "otsikko": "Mikromuovit, hybridilentokoneet ja robottikollegat – muun muassa näitä vuosi 2027 voi tuoda tullessaan",
+    "linkki": "https://www.ksml.fi/uutissuomalainen/10079355",
     "lahde": "Keskisuomalainen",
     "yhteenveto": "",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Asiantuntija: \"Venäjän toimintatapoihin on kuulunut myös tarkoituksellinen epäselvyyden luominen\"",
-    "linkki": "https://www.ksml.fi/uutissuomalainen/10072956",
-    "lahde": "Keskisuomalainen",
-    "yhteenveto": "Ulko- ja turvallisuuspolitiikan asiantuntijan Henri Vanhasen mukaan isoin kysymys on, \"miten venäläinen pitkän kantaman täsmäohjus päätyi Suomen alueelle\".",
-    "alue": "Koko Suomi",
-    "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
-  },
-  {
-    "otsikko": "Jyväskylässä on tapaninpäivänä useita Tapsan tansseja – \"Lääke niille, joita väsyttää sukulaisissa pönötys\"",
-    "linkki": "https://www.ksml.fi/paikalliset/10069945",
+    "otsikko": "Poliisi tutkii Forssan huoltoasemapaloa rikoksena – kaipaa havaintoja kahdesta nuoresta",
+    "linkki": "https://www.ksml.fi/uutissuomalainen/10085513",
     "lahde": "Keskisuomalainen",
     "yhteenveto": "",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Lehto mukana Vaasan EnergyWeekeillä keskiviikkona 18.3.2026",
-    "linkki": "https://lehto.fi/lehto-mukana-vaasan-energyweekeilla-keskiviikkona-18-3-2026/",
-    "lahde": "Lehto Group",
-    "yhteenveto": "<p>Lehto osallistuu Vaasan EnergyWeek -tapahtumaan keskiviikkona 18.3.2026. EnergyWeek on yksi Pohjoismaiden merkittävimmistä energia-alan verkostoitumis- ja seminaarikokonaisuuksista, joka kokoaa Vaa...",
+    "otsikko": "Janne, 44, ja Laura Muhonen, 43, ovat sisaruksia, joita luullaan jopa pariskunnaksi – Nyt he jatkavat yhdessä vanhempiensa elämäntyötä",
+    "linkki": "https://www.ksml.fi/uutissuomalainen/10084566",
+    "lahde": "Keskisuomalainen",
+    "yhteenveto": "Pikkusiskon, toimitusjohtaja Laura Muhosen mieli tekisi toimistosta käytännön töihin, kuten kuljetuksia ajamaan. Isoveli, logistiikkavastaava Janne Muhonen puolestaan karttaa tietokonehommia.",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
-    "otsikko": "Virta päällä vihreässä siirtymässä – Lehto Groupin uusi alku energia-alalla",
-    "linkki": "https://lehto.fi/virta-paalla-vihreassa-siirtymassa-lehto-groupin-uusi-alku-energia-alalla/",
-    "lahde": "Lehto Group",
-    "yhteenveto": "<p>Energiajärjestelmä on murroksessa – ja muutos on täynnä mahdollisuuksia. Kun yhteiskunta sähköistyy ja uusiutuva energia ottaa yhä suuremman roolin, tarvitaan ratkaisuja, jotka pitävät kokonaisuude...",
+    "otsikko": "Dokumenttisarjan saaneen Roxetten oli tarkoitus esiintyä Jyväskylässä kesällä 2016 – Sataman yö -festivaali toi kaupunkiin maailmantähtiä",
+    "linkki": "https://www.ksml.fi/paikalliset/10082111",
+    "lahde": "Keskisuomalainen",
+    "yhteenveto": "",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
-  },
-  {
-    "otsikko": "Kalajoelle uutta energiaa – suunnitteilla 30 MW sähkövarasto",
-    "linkki": "https://lehto.fi/kalajoelle-uutta-energiaa-suunnitteilla-30-mw-sahkovarasto/",
-    "lahde": "Lehto Group",
-    "yhteenveto": "<p>Virta päällä ja suunta kohti uusia energiahankkeita! Olemme allekirjoittaneet liiketoimintakauppasopimuksen, jonka myötä Lehto Group Oyj hankkii oikeudet, sopimukset ja luvat suuren sähkövaraston r...",
-    "alue": "Koko Suomi",
-    "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
-  },
-  {
-    "otsikko": "Lehdolla käynnissä akkupuistohanke Pielavedellä",
-    "linkki": "https://lehto.fi/lehdolla-kaynnissa-akkupuistohanke-pielavedella/",
-    "lahde": "Lehto Group",
-    "yhteenveto": "<p>9 MW / 18 MWh energiavarasto valmistuu 2026 alkuvuodesta Lehto Group Oyj:llä on käynnissä merkittävä energiahanke Pielavedellä, jossa rakennetaan 9 MW / 18 MWh akkupuisto tukemaan Suomen sähköverko...",
-    "alue": "Koko Suomi",
-    "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Härkämäen uuden päiväkodin rakentaminen alkaa tammikuussa 2027 Turussa",
@@ -312,7 +276,7 @@
     "yhteenveto": "<p>Härkämäen päiväkoti on yksi vuokramallin päiväkodeista, joihin tulee yhteensä yli 700 varhaiskasvatuspaikkaa.</p><p>The post <a href=\"https://lapti.fi/ajankohtaista/harkamaen-uuden-paivakodin-raken...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Lapti aloittaa uuden seurakuntatalon rakennustyöt Hämeenlinnassa",
@@ -321,7 +285,7 @@
     "yhteenveto": "<p>Seurakuntatalon ja kylkeen nousee lisäksi asuntoja. Kokonaisuuden on määrä valmistua lokakuussa 2028. Lapti voitti rakennusurakan kilpailutuksen parhaalla hinta-laatusuhteella.</p><p>The post <a hr...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Turun Nummenpakkaan nousee uusia koteja – Sepän rakentaminen alkaa",
@@ -330,7 +294,7 @@
     "yhteenveto": "<p>Asunto Oy Turun Nummenpakan Sepän rakentamispäätös on tehty ja rakentaminen alkaa.</p><p>The post <a href=\"https://lapti.fi/ajankohtaista/turun-nummenpakkaan-nousee-uusia-koteja-sepan-rakentaminen-...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Raisionlahden koulun rakentaminen alkaa",
@@ -339,7 +303,7 @@
     "yhteenveto": "<p>Raisionlahden uusi alakoulu tehdään noin neljällesadalle oppilaalle. Oppilaat pääsevät kouluun elokuussa 2028.</p><p>The post <a href=\"https://lapti.fi/ajankohtaista/raisionlahden-koulun-rakentamin...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "LogoHub harjakorkeudessa – Turun ratapihan uusi asema- ja pysäköintikeskus avautuu touko-kesäkuun vaihteessa 2027",
@@ -348,7 +312,7 @@
     "yhteenveto": "<p>LogoHub on merkittävä osa Turun keskustan ja Logomon alueen kehitystä ja tukee Logomon tapahtuma- ja liiketoiminnan kasvua.</p><p>The post <a href=\"https://lapti.fi/ajankohtaista/logohub-harjakorke...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Kansainvälisten teollisuushankkeiden konkari Tuomo Tuomi projektijohtajaksi Lujatalon teollisuus- ja datakeskusrakentamiseen",
@@ -357,7 +321,7 @@
     "yhteenveto": "<p><strong>Lujatalo vahvistaa teollisuus- ja datakeskusrakentamisen osaamistaan nimittämällä Tuomo Tuomen </strong><strong>projektijohtajaksi 1.1.2027 alkaen. Tuomella on pitkä kokemus vaativista teol...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Lujatalo rakentaa uuden S-marketin Kuopion Neulamäkeen",
@@ -366,7 +330,7 @@
     "yhteenveto": "<p><strong>Lujatalo toteuttaa Osuuskauppa PeeÄssälle uuden S-marketin Kuopion Neulamäkeen. Hanke jatkaa Lujatalon vahvaa kaupan rakentamisen osaamista sekä yhteistyötä PeeÄssän kanssa, sillä samaan ai...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Lujabetoni esittelee Optiopölkyn – uusi ratkaisu raiderakentamisessa mahdollistaa kustannustehokkaan raideleveyden muutoksen",
@@ -375,7 +339,7 @@
     "yhteenveto": "<p><strong>Lujabetoni Oy on kehittänyt uuden ratapölkkyinnovaation, Optiopölkyn, joka mahdollistaa Suomen rataverkon raideleveyden hallitun ja edullisen muuttamisen tulevaisuudessa ilman mittavia kert...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Lujatalo käynnistää omaperusteisen kerrostalon rakentamisen Tampereen Hatanpäähän",
@@ -384,7 +348,7 @@
     "yhteenveto": "<p><strong>Lujatalo on tehnyt rakentamispäätöksen Tampereen Hatanpäähän rakennettavasta omaperusteisesta asuinkerrostalohankkeesta. Asunto Oy Tampereen Pioni rakentuu Tampereen historiallisen kaupunki...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Lujatalo käynnisti Duke-korttelin rakentamisen Herttoniemessä – lähes 500 asuntoa valmistuu vaiheittain vuodesta 2028 alkaen",
@@ -393,7 +357,7 @@
     "yhteenveto": "<p><strong>Lujatalo on aloittanut Urban Partners Oy:n Duke-korttelin rakentamisen Helsingin Herttoniemeen. Noin 27 400 kerrosneliömetrin hankkeeseen valmistuu 494 asuntoa, joista osa hoiva-asuntoja. E...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Jatkeen toteuttama Tampereen uusi pääpoliisiasema valmistui aikataulussa ja kustannusarvion alittaen",
@@ -402,7 +366,7 @@
     "yhteenveto": "<p>Jatke Pirkanmaa Oy:n kärkihankeallianssikumppanina toteuttama Tampereen uusi pääpoliisiasema on valmistunut Nekalaan. Jatke luovutti valmiin rakennuksen tilaajalle Senaatti-kiinteistöille perjantai...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Jatke aloitti Turun Petreliuksen alueen rakentamisen, ensimmäisinä hoivakiinteistö ja ruokakauppa",
@@ -411,7 +375,7 @@
     "yhteenveto": "<p>Jatke Länsi-Suomi ja Kela sopivat Turun Petreliuksen alueella sijaitsevan entisen Petrean kuntoutuskeskuksen 5,8 hehtaarin alueen ja noin 30 000 neliömetrin kiinteistön kaupasta tammikuussa 2025. K...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "As Oy Hiekkaharjun Huippu valmistui etuajassa Vantaan Hiekkaharjuun",
@@ -420,7 +384,7 @@
     "yhteenveto": "<p>Jatke on luovuttanut As Oy Hiekkaharjun Huipun tilaajalle Etukodit Oy:lle marraskuun lopussa 2026. Osoitteessa Pellavapolku 4 sijaitsevat asuinkerrostalot valmistuivat noin kolme kuukautta alkuperä...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "TVT:lle jo 11 kerrostaloa Turkuun tänä vuonna",
@@ -429,7 +393,7 @@
     "yhteenveto": "<p>Jatke Länsi-Suomi Oy on saanut kuluneen vuoden aikana valmiiksi TVT Asunnot Oy:lle kolme vuokra-asuntokohdetta Murkionkadulla, Kaerlantiellä ja Saarenmaankadulla. </p>\n<p>The post <a href=\"https://...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Jatke rakentaa Nebiukselle datakeskusta Mäntsälään",
@@ -438,7 +402,7 @@
     "yhteenveto": "<p>Valmistuessaan datakeskuksen teho tulee olemaan 70 MW. </p>\n<p>The post <a href=\"https://jatke.fi/ajankohtaista/jatke-rakentaa-nebiukselle-datakeskusta-mantsalaan/\">Jatke rakentaa Nebiukselle datak...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Fira uudistaa 70 metriä korkean toimistokiinteistön Helsingin Ruoholahdessa",
@@ -447,7 +411,7 @@
     "yhteenveto": "<p>Artikkeli <a href=\"https://fira.fi/tiedote/fira-uudistaa-toimistokiinteiston-helsingin-ruoholahdessa/\">Fira uudistaa 70 metriä korkean toimistokiinteistön Helsingin Ruoholahdessa</a> julkaistiin en...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Toimitilojen hankekehitys: päätökset vaihe vaiheelta tarpeesta rakentamispäätökseen",
@@ -456,7 +420,7 @@
     "yhteenveto": "<p>Mitä toimitilahankkeessa pitää ratkaista ennen rakentamispäätöstä? Hankekehityksen viisi vaihetta tarveselvityksestä rakentamisen valmisteluun.</p>\n<p>Artikkeli <a href=\"https://fira.fi/blog/toimit...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Fira valittiin Töölön kisahallin perusparannuksen toteuttajaksi – suunnittelu etenee yhdessä käyttäjien kanssa",
@@ -465,7 +429,7 @@
     "yhteenveto": "<p>Artikkeli <a href=\"https://fira.fi/tiedote/fira-valittiin-toolon-kisahallin-perusparannuksen-toteuttajaksi/\">Fira valittiin Töölön kisahallin perusparannuksen toteuttajaksi – suunnittelu etenee yhd...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Talouden prosesseissa ei ole toleransseja – siitä huolehtii Firan Vilma Orrenmaa",
@@ -474,7 +438,7 @@
     "yhteenveto": "<p>Artikkeli <a href=\"https://fira.fi/uutiset/talouden-prosesseissa-ei-ole-toleransseja/\">Talouden prosesseissa ei ole toleransseja – siitä huolehtii Firan Vilma Orrenmaa</a> julkaistiin ensimmäisen k...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Kiinteistön käyttötarkoituksen muutos ei ole rakennushanke – se on kiinteistönomistajan liiketoimintapäätös",
@@ -483,7 +447,7 @@
     "yhteenveto": "<p>Miten rakennuksen käyttötarkoituksen muutoksella saadaan parempaa bisnestä?</p>\n<p>Artikkeli <a href=\"https://fira.fi/blog/kayttotarkoituksen-muutos-on-kiinteistonomistajan-liiketoimintapaatos/\">Ki...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Betonirakentaminen kiihtyi Kurkela–Kuusisto-hankkeella – Kreate urakoinut jo 60 valua yhdeksän sillan ja uuden väylän rakenteisiin",
@@ -492,7 +456,7 @@
     "yhteenveto": "<p>Keväällä toteutusvaiheeseen siirtyneellä Mt 180 Kurkela–Kuusisto -hankkeella Kreate rakentaa Kaarinan läntistä ohitustietä, yhdeksää siltaa ja vaativia pohjarakenteita. Väyläviraston tilaamalla han...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Eetun kreatempi kesä kulttuurihistoriallisessa ympäristössä",
@@ -501,7 +465,7 @@
     "yhteenveto": "<p>Kaksoisveljen perässä alalle Eetu Liukkonen on kotoisin Porvoosta, mutta muutti Tampereelle opiskelemaan rakennustekniikkaa. – Oikeastaan kaikki lähti siitä, kun kaksoisveli kertoi menevänsä opiske...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Herkuleksen kreatempi kesä herätti ajatuksen infra-alalle siirtymisestä",
@@ -510,7 +474,7 @@
     "yhteenveto": "<p>Kuka olet? Olen Herkules Finning, haalariharjoittelija Ritaportin työmaalla Oulussa. Työskentelen suurella siltatyömaalla, jossa pääsen kartuttamaan kokemusta monipuolisten infrarakentamisen työteh...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Kreate voitti Liminka–Oulu-kaksoisraiteen ensimmäisen rakennusurakan",
@@ -519,7 +483,7 @@
     "yhteenveto": "<p>Vaativan infran rakentamiseen keskittynyt Kreate on voittanut Oulussa sijaitsevan Oulunlahden ylikulkusillan urakan. Noin 8 miljoonan euron urakka käynnistää Liminka–Oulu-kaksoisraidehankkeen raken...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   },
   {
     "otsikko": "Ilarin kreatempi kesä Tikkurilantien Kiertotalousalueella",
@@ -528,6 +492,6 @@
     "yhteenveto": "<p>Lapion varresta kiertotalousalueen työnjohtoon Kesällä 2026 Vantaan Tikkurilantien kiertotalousalueella työnjohtoharjoittelua tehnyt Ilari Koski päätyi rakennusalalle yhdistämään kiinnostuksensa ym...",
     "alue": "Koko Suomi",
     "aihepiiri": "Alan yritykset",
-    "paiva": "2026-12-25"
+    "paiva": "2027-01-01"
   }
 ]
